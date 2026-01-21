@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countryside Edition</title>
+    <!-- Import Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            background-color: #fcfaf2;
+            /* Cream/Parchement */
+            background-image: url('background.png');
+            /* Vintage floral */
+            background-repeat: repeat;
+            background-size: 400px;
+            /* Adjusted size */
+            font-family: 'Lato', sans-serif;
+            text-align: center;
+            padding: 50px;
+            color: #4a4a4a;
+            /* Soft charcoal */
+            line-height: 1.8;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5em;
+            color: #556b2f;
+            /* Dark Olive Green */
+            margin-bottom: 0.5em;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.8em;
+            color: #35181c;
+            /* Dusty Rose/Brown */
+            margin-bottom: 40px;
+        }
+
+        img {
+            border: 6px double #b8860b;
+            /* Antique Gold double border */
+            border-radius: 4px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.15);
+            max-width: 100%;
+            height: auto;
+            margin-top: 40px;
+            background-color: white;
+            padding: 5px;
+            /* Matting effect */
+        }
+
+        .button-container {
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+
+        .cool-button {
+            background-color: #a4b7a0;
+            /* Sage Green */
+            color: #fcfaf2;
+            padding: 15px 40px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3em;
+            border: 1px solid #8f9e8b;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .cool-button:hover {
+            background-color: #8f9e8b;
+            transform: translateY(-2px);
+            box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .nyan-gif {
+            max-width: 100%;
+            height: auto;
+            /* Applying a sepia filter to make nyan cat fit in slightly better, while still being ridiculous */
+            filter: sepia(0.3);
+        }
+
+        .favorites-section {
+            background-color: rgba(255, 255, 255, 0.6);
+            padding: 40px;
+            border: 1px solid #dcdcdc;
+            border-radius: 8px;
+            display: inline-block;
+            margin-top: 50px;
+            box-shadow: inset 0 0 20px rgba(255, 250, 240, 0.5);
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .favorites-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            color: #556b2f;
+            /* Dark Olive Green */
+            border-bottom: 1px solid #b8860b;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .favorites-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .favorites-section li {
+            margin: 15px 0;
+        }
+
+        .favorites-section li a {
+            font-size: 1.3em;
+            color: #8b5f65;
+            /* Dusty Rose */
+            text-decoration: none;
+            border-bottom: 1px dotted #8b5f65;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+        }
+
+        .favorites-section li a:hover {
+            color: #b8860b;
+            /* Antique Gold */
+            border-bottom: 1px solid #b8860b;
+        }
+
+        /* Media Query for smaller screens */
+        @media (max-width: 600px) {
+            body {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2.5em;
+            }
+
+            p {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Bienvenue au Manoir O1CD19</h1>
+    <p>"It is a truth universally acknowledged, that a queen in possession of a good fortune, must be in want of a
+        book."</p>
+
+    <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnJ5M2ZpbnBqMmhvN3JlOXpuenVjZXJjNWQ3Nnd6NzdqOXJjdm11ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/941Z8VnmkIYrC/giphy.gif"
+        Une reine et sa couronne">
+
+    <div class="button-container">
+        <button class="cool-button" onclick="playPigeonSound()">Me téléporter dans le 11e</button>
+    </div>
+
+    <div class="favorites-section">
+        <h2>Correspondances & Lectures</h2>
+        <ul>
+            <li><a href="https://en.wikipedia.org/wiki/Cotswolds" target="_blank">Cotswolds</a></li>
+            <li><a href="https://www.lemonde.fr/m-styles/article/2025/10/26/est-ce-bien-raisonnable-de-porter-une-doudoune-sans-manches_6649671_4497319.html"
+                    target="_blank">Bien porter la doudoune sans manches</a></li>
+            <li><a href="https://victoiretuaillon.substack.com/" target="_blank">Fan zone</a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Tradwife#:~:text=A%20tradwife%20(a%20portmanteau%20of%20tradition%20and%20alt%2Dlite%20movements."
+                    target="_blank">Tradwife</a></li>
+            <li><a href="https://www.bbc.co.uk/food/recipes" target="_blank">Gastronomie anglaise : oxymore ?</a>
+            </li>
+        </ul>
+    </div>
+
+    <audio id="pigeonSound" src="pigeon-82804.mp3" preload="auto"></audio>
+
+    <script>
+        function playPigeonSound() {
+            var sound = document.getElementById("pigeonSound");
+            sound.play();
+            alert('Coo coo ! (Perdu ! Saclay!)');
+        }
+    </script>
+
+</body>
+
+</html>
